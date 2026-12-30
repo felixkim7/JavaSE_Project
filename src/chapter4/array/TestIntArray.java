@@ -4,6 +4,12 @@ public class TestIntArray {
 
 	public static void main(String[] args) {
 		//TODO int 타입의 1차원 배열을 연습해봄 완성을 덜함
+		int[] numbers = new int[10];
+		numbers[0] = 10;
+		System.out.println(numbers);
+		System.out.println(numbers[0]);
+		
+		
 		
 		//int 타입의 배열을 선언
 		int[] nums;
